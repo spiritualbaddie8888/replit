@@ -1,0 +1,281 @@
+Prompt für Webdesign-AI
+
+Titel des Prompts:
+Erstelle eine moderne, responsive, visuell hochwertige Website für ein Unternehmen, das Online-Automationen anbietet – basierend auf dem Stil und der Struktur von https://landio.framer.website
+, aber vollständig eigenständig, individuell und in deutscher Sprache. Das Design soll professionell, überzeugend, nutzerfreundlich und technisch auf dem neuesten Stand sein.
+
+1. Ziel & Kontext der Website
+
+Die Website dient als digitale Plattform zur Präsentation von Dienstleistungen im Bereich Prozessautomatisierung, AI-Lösungen und Systemintegration. Ziel ist es, potenzielle Kunden von den Vorteilen der Automatisierung zu überzeugen, Vertrauen aufzubauen und sie zur Kontaktaufnahme oder Buchung eines Erstgesprächs zu bewegen. Sie soll informieren, differenzieren und konvertieren – mit klarem, modernem Design und Fokus auf User Experience.
+
+2. Designstil & Ästhetik
+
+Gesamtwirkung: Modern, clean, professionell, technisch
+
+Layout: Großzügig, strukturiert, mit viel Weißraum bzw. dunklen Flächen
+
+Design-System: Rasterbasiert, klar gegliedert, visuelle Hierarchie
+
+Farbschema:
+
+Hintergrund: Schwarz oder sehr dunkles Grau
+
+Text: Weiß oder Hellgrau
+
+Akzentfarbe: Auffälliges Kontrast-Highlight (z. B. Cyan-Blau oder Orange) für Buttons, Links, Hover-Zustände
+
+Typografie:
+
+Headings: Große, serifenlose Schrift, z. B. „Manrope“, „Inter“ oder „Myriad“
+
+Bodytext: Gleiche Familie, normalgewichtig, hohe Lesbarkeit
+
+Bildsprache:
+
+Minimalistische Icons
+
+Abstrakte Illustrationen
+
+Optional: echte Kundenfotos für Testimonials
+
+Animationen:
+
+Soft Fade-Ins beim Scrollen
+
+Slide-In oder Zoom bei Icons
+
+Parallaxeffekt im Hero-Hintergrund
+
+Button Hover States: Schatten, Farbumkehr, leichtes Skalieren
+
+3. Technische Anforderungen
+
+Responsives Design: Optimiert für Desktop, Tablet und Smartphone
+
+Performance: Schnelle Ladezeit, sauberes HTML/CSS/JS, gute Lighthouse-Werte
+
+SEO-Basis: Semantische Struktur, Meta-Tags, ALT-Texte
+
+Integrationen:
+
+Buchungssystem (z. B. Calendly)
+
+Optionaler Blog (für SEO und Content-Marketing)
+
+Lead-Formular mit Validierung
+
+Accessibility: Barrierearme Gestaltung, ausreichend Kontraste, Fokus-Styles
+
+4. Seitenstruktur & Inhalt
+4.1 Startseite (Hero-Section)
+
+Hintergrund: Dunkel, ggf. leicht animiertes Pattern oder Tech-Motiv (subtil, nicht dominant)
+
+Überschrift (H1):
+Create, Automate & Innovate.
+
+Subline (H2):
+Wir kümmern uns um Automationen, damit du dich auf Wachstum konzentrieren kannst.
+
+Call to Action:
+„Kostenloses Erstgespräch buchen“ (Verlinkung zu Formular oder Terminbuchung)
+
+Elemente: Headline, Subline, Primär-CTA, ggf. Sekundär-CTA („Mehr erfahren“)
+
+Animation: Fade-In für Texte, Parallax beim Scrollen
+
+4.2 Warum wir? (Benefits)
+
+Überschrift: Warum setzt man auf Automationen mit uns?
+
+Struktur: 3–5 Cards nebeneinander oder in Grid
+
+Jede Karte enthält:
+
+Ein Icon (einheitlicher Stil, reduziert)
+
+Eine Benefit-Überschrift
+
+Eine kurze Beschreibung
+
+Beispiele:
+
+Echtzeit-Insights – Smarte Daten zur richtigen Zeit
+
+Zeit- & Kostenersparnis – Weniger manuelle Arbeit, schlankere Prozesse
+
+Fehlerreduktion – Automatisierte Abläufe = weniger menschliches Versagen
+
+Skalierbarkeit – Systeme wachsen mit deinem Business
+
+4.3 Unsere Leistungen
+
+Überschrift: Unsere Leistungen
+
+Aufbau: Raster von 4–5 gleich großen Sektionen
+
+Jede Leistung umfasst:
+
+Titel
+
+Kurztext (1–3 Zeilen)
+
+Passendes Icon oder Mini-Illustration
+
+Leistungen im Überblick:
+
+Automatisierung von Workflows (CRM, Buchhaltung, Marketing etc.)
+
+Individuelle AI-Lösungen (z. B. Chatbots, Entscheidungshelfer)
+
+Integrationen & API-Anbindungen (z. B. Slack, Zapier, Microsoft 365)
+
+Datenanalyse & Monitoring (Dashboards, Reports)
+
+Prozessberatung & Konzeption (optional)
+
+4.4 Unser Prozess
+
+Überschrift: Unser schlanker Ablauf
+
+Darstellung: Nummerierte Steps (z. B. 1–4)
+
+Jeder Schritt enthält:
+
+Schrittname
+
+Kurze Beschreibung
+
+Passendes Icon
+
+Schritte:
+
+Analyse & Konzept
+
+Prototyp & Testing
+
+Entwicklung & Integration
+
+Launch & Monitoring
+
+Layout-Vorschläge: Horizontaler Stepper oder vertikales Timeline-Modul
+
+Animation: Slide-In links/rechts beim Scrollen
+
+4.5 Erfolgsgeschichten / Testimonials
+
+Überschrift: So haben Unternehmen profitiert
+
+Darstellung: Grid oder Karussell mit je 2–3 Testimonials sichtbar
+
+Inhalte je Testimonial:
+
+Kundenlogo (optional)
+
+Zitat (1–2 Sätze)
+
+Optional: Name, Funktion, Foto
+
+Beispiele:
+
+Firma X: „30 % Zeitersparnis in Support-Prozessen“
+
+Firma Y: „Umsatz steigt um 20 % durch bessere Lead-Nurturing Automationen“
+
+Vertrauensverstärker: Logos in monochromem Slider mit „Bekannt aus“ oder „Unsere Kunden“
+
+4.6 Preise / Pakete
+
+Überschrift: Unsere Pakete
+
+Darstellung: Drei Pricing Cards nebeneinander
+
+Jede Karte beinhaltet:
+
+Titel des Pakets (z. B. Starter, Business, Enterprise)
+
+Kurze Leistungsauflistung (Bulletpoints)
+
+Preisangabe („ab 1.500 €/Monat“ oder „auf Anfrage“)
+
+CTA-Button (z. B. „Jetzt starten“, „Angebot einholen“)
+
+Design: Kontraste, Hover-Zustände, klar unterscheidbar
+
+4.7 Blog / Ressourcen (optional)
+
+Überschrift: Insights, Tipps & Tools
+
+Darstellung: Grid oder Liste mit Artikelkarten
+
+Jede Karte enthält:
+
+Titel
+
+Vorschautext
+
+CTA-Button: „Mehr lesen“
+
+Beispiele für Themen:
+
+Automatisierung im Marketing
+
+Wenn KI sinnvoll ist
+
+Unsere besten Tools für Automationen
+
+Nutzen: SEO, Autorität, organische Sichtbarkeit
+
+4.8 Kontakt / Call-to-Action
+
+Überschrift: Bereit für smarte Prozesse?
+
+Darstellung: Zwei Optionen nebeneinander oder untereinander
+
+Formular:
+
+Felder: Name, E-Mail, Unternehmen, Nachricht
+
+DSGVO-Hinweis, Checkbox
+
+Button: „Kostenloses Erstgespräch anfragen“
+
+Terminbuchung: Integration mit Calendly oder Link zu externer Buchungsseite
+
+Optional: Telefonnummer & E-Mail als Alternative
+
+4.9 Footer
+
+Bestandteile:
+
+Navigation (Seitenlinks)
+
+Impressum & Datenschutz
+
+Logo (klein)
+
+E-Mail, ggf. Telefonnummer
+
+Social-Media-Icons (LinkedIn, X, evtl. YouTube)
+
+Design: Dezent, kontraststark, mit klarer Trennung von Hauptinhalt
+
+5. Interaktive Elemente & Animationen
+
+Hero-Bereich: Parallaxhintergrund, Text-Fade beim Laden
+
+Buttons: Hover-Farbe, Schatten, leichtes Vergrößern
+
+Icons: Slide-In beim Scrollen
+
+Sections: Animiertes Einblenden bei Sichtbarkeit
+
+Navigation: Sticky Header mit leichter Transparenz
+
+6. Mobile Layout / Responsivität
+
+Hero-Text & CTA zentriert
+
+Abschnitte einspaltig gestapelt
+
+Cards & Grids als Swiper oder gestapelt
